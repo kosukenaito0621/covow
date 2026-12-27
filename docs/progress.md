@@ -319,3 +319,10 @@
 
 ### 次にやること
 - covow-lead が現在地を確認し、フェーズ3.5 の段取りをオーナーに提案する
+
+## 2026-12-27：ライブラリの点検と更新（全アプリ横断・セキュリティ）
+- ブランチ `chore/deps-2026-12-27`（worktree C:\dev\wt-deps\covow、GitHub の main 710257c から）に保存。未push・未公開。
+- 上げたもの：hono 4.13.28（認証などの中継ぎ処理をすり抜けられる不具合の修正）、vite 8.4.6（開発サーバーの重大な脆弱性）、wrangler 4.177・Cloudflare のプラグイン（undici・ws・zod の修正）、vitest 5.1、ほか同じ大きな版の中の更新。linkedom の HTML 部品は overrides で修正版（htmlparser2 12）に差し替え。CI と公開手順を Node 24 に。
+- 上げなかったもの：budoux は 0.10.0 のまま（新しい版は日本語の改行位置が変わる）。hono 5・TypeScript 7・motion 15 などの大きな版上げは見送り。drizzle-kit と PWA 作成道具の中の中程度8件は、組み立て・開発のときだけ使う部品で、直すには古い版へ戻すしかないため保留。compatibility_date（2026-10-25）は動きが変わりうるので据え置き。
+- 結果：npm audit 33件 → 8件（すべて中程度・開発用）。check（型・lint・テスト170件）・build 合格。
+- 次：内藤さんの OK のあと main へ統合 → Actions の Deploy を手動実行。
