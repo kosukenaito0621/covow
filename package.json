@@ -27,7 +27,7 @@
     "@fontsource/doto": "^5.3.1",
     "@tanstack/react-query": "^5.108.11",
     "@tanstack/react-router": "^1.172.1",
-    "budoux": "^0.10.5",
+    "budoux": "^0.10.0",
     "d3-scale": "^4.0.3",
     "d3-shape": "^3.2.1",
     "drizzle-orm": "^0.45.4",
@@ -67,5 +67,10 @@
     "esbuild@0.25.12": true,
     "esbuild@0.28.2": true,
     "workerd@1.20261217.1": true
+  },
+  "overrides": {
+    "linkedom": {
+      "htmlparser2": "^12.0.0"
+    }
   }
 }
